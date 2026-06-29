@@ -1,0 +1,46 @@
+/* Hide default cursors completely */
+* {
+  cursor: none !important;
+}
+
+.cursor-main {
+  position: fixed;
+  top: -4px; /* Center 8px dot */
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  pointer-events: none;
+  z-index: 10000;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.cursor-main.hovering {
+  transform: scale(0); /* Hide the dot when hovering */
+  opacity: 0;
+}
+
+.cursor-trail-1 {
+  position: fixed;
+  top: -20px; /* Center 40px bubble */
+  left: -20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid var(--accent);
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.cursor-trail-1.hovering {
+  transform: scale(1.5);
+  background-color: rgba(33, 241, 168, 0.1); /* Slight fill on hover */
+}
+
+/* Remove trail 2 */
+.cursor-trail-2 {
+  display: none;
+}

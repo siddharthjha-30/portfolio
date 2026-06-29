@@ -1,12 +1,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --bg-color: #050505;
+  --bg-color: #171717;
   --text-primary: #ffffff;
-  --text-secondary: #888888;
-  --accent: #ffffff;
-  --border-color: rgba(255, 255, 255, 0.1);
+  --text-secondary: #a0a0a0;
+  --accent: #21F1A8;
+  --border-color: rgba(255, 255, 255, 0.05);
   --font-main: 'Inter', system-ui, sans-serif;
+  
+  /* Neumorphism Shadows for #171717 */
+  --shadow-dark: #090909;
+  --shadow-light: #252525;
+  --neumorph-outer: 6px 6px 12px var(--shadow-dark), -6px -6px 12px var(--shadow-light);
+  --neumorph-outer-hover: 8px 8px 16px var(--shadow-dark), -8px -8px 16px var(--shadow-light);
+  --neumorph-inner: inset 4px 4px 8px var(--shadow-dark), inset -4px -4px 8px var(--shadow-light);
+  --neumorph-inner-deep: inset 6px 6px 12px var(--shadow-dark), inset -6px -6px 12px var(--shadow-light);
 }
 
 * {
