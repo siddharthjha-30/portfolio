@@ -25,9 +25,10 @@
 }
 
 .logo {
-  font-size: 1.2rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
 }
 
 .nav-links {
@@ -36,7 +37,9 @@
 }
 
 .nav-links a {
+  font-family: var(--font-main);
   font-size: 0.9rem;
+  font-weight: 500;
   color: var(--text-secondary);
   transition: color 0.3s ease;
 }
@@ -114,11 +117,22 @@
 
 /* Hero Typography */
 .hero-title {
-  font-size: clamp(3rem, 8vw, 6rem);
-  line-height: 1;
-  margin-bottom: 2rem;
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 1.08;
+  margin: 0;
+  font-weight: 700;
   letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+
+.hero-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 400;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
 }
 
 .hero-subtitle {
@@ -129,24 +143,15 @@
   line-height: 1.5;
 }
 
-.primary-button {
-  display: inline-block;
-  padding: 1rem 2.5rem;
-  background-color: var(--text-primary);
-  color: var(--bg-color);
-  border-radius: 100px;
-  font-weight: 500;
-  font-size: 1rem;
-}
-
 .section-title {
   position: relative;
   display: inline-block;
-  font-size: 1rem;
-  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 500;
   color: var(--text-secondary);
   text-transform: uppercase;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.16em;
   margin-bottom: 2rem;
   padding-bottom: 0.75rem;
 }
@@ -248,8 +253,39 @@
 }
 
 .card h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.card h3.skill-name {
+  font-family: var(--font-main);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.testimonial-quote {
+  font-family: var(--font-main);
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.testimonial-name {
+  font-family: var(--font-main);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  margin: 0;
+}
+
+.testimonial-role {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
 }
 
 .card p {
@@ -259,7 +295,8 @@
 
 .typewriter-cursor {
   display: inline-block;
-  font-weight: 200;
+  font-family: var(--font-main);
+  font-weight: 300;
   color: var(--accent);
   animation: blink 1s step-end infinite;
   margin-left: 4px;
@@ -289,12 +326,15 @@
 }
 
 .primary-button {
+  display: inline-block;
   background-color: var(--bg-color);
   color: var(--accent);
   border: none;
   padding: 1rem 2rem;
-  font-size: 1rem;
+  font-family: var(--font-main);
+  font-size: 0.95rem;
   font-weight: 600;
+  letter-spacing: 0.01em;
   border-radius: 100px;
   cursor: pointer;
   box-shadow: var(--neumorph-outer);
@@ -402,9 +442,10 @@
 }
 
 .project-click-label {
+  font-family: var(--font-mono);
   font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   color: var(--text-secondary);
   text-transform: uppercase;
   margin-bottom: 0.5rem;
@@ -412,8 +453,11 @@
 }
 
 .project-title-large {
-  font-size: 1.8rem;
-  font-weight: 800;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
   color: var(--text-primary);
   text-transform: uppercase;
   margin: 0;
@@ -422,7 +466,8 @@
 .project-info p {
   color: var(--text-secondary);
   margin-bottom: 1.5rem;
-  font-size: 1.1rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .tech-tags {
@@ -432,8 +477,10 @@
 }
 
 .tech-tag {
-  font-size: 0.8rem;
-  padding: 0.4rem 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  padding: 0.4rem 0.9rem;
   border: 1px solid var(--border-color);
   border-radius: 100px;
   color: var(--text-secondary);
@@ -470,12 +517,24 @@
 }
 
 .list-meta {
+  font-family: var(--font-mono);
   color: var(--text-secondary);
+  font-size: 0.8rem;
+}
+
+.list-meta strong {
+  display: inline-block;
+  margin-top: 0.25rem;
+  font-family: var(--font-main);
   font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
 }
 
 .list-content h3 {
-  font-size: 1.5rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
   margin-bottom: 0.5rem;
 }
 
@@ -549,7 +608,9 @@
 }
 
 .contact-links-column h3 {
+  font-family: var(--font-display);
   font-size: 1.2rem;
+  font-weight: 600;
   color: var(--text-primary);
   margin: 0;
 }
@@ -557,7 +618,7 @@
 .footer-link {
   color: var(--text-secondary);
   text-decoration: none;
-  font-size: 1rem;
+  font-size: 0.95rem;
   transition: color 0.3s ease;
 }
 
@@ -601,8 +662,9 @@
 .logo {
   display: inline-block;
   color: var(--accent);
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: 0.14em;
   white-space: nowrap;
 }

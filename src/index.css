@@ -1,12 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
 :root {
   --bg-color: #171717;
   --text-primary: #ffffff;
   --text-secondary: #a0a0a0;
   --accent: #21F1A8;
   --border-color: rgba(255, 255, 255, 0.05);
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
   --font-main: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
   
   /* Neumorphism Shadows for #171717 */
   --shadow-dark: #090909;
@@ -35,6 +35,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
   line-height: 1.6;
   overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
 }
 
 #root {
@@ -68,7 +75,8 @@ body {
 
 /* Typography Utilities */
 h1, h2, h3, h4, h5, h6 {
-  font-weight: 500;
+  font-family: var(--font-display);
+  font-weight: 600;
   letter-spacing: -0.02em;
 }
 
