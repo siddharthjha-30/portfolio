@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform, useMotionValue, useSpring } from 'framer-motion';
 import { useState, useRef, useEffect } from 'react';
 import { portfolioData } from '../data/portfolio';
+import profileImage from '../assets/profile.png';
 import './Portfolio2D.css';
 
 function useHorizontalSnapScroll(numSections) {
@@ -303,7 +304,11 @@ export default function Portfolio2D() {
               transition={{ duration: 0.8 }}
               viewport={{ once: true }}
             >
-              [ Profile Image ]
+              <img
+                src={profileImage}
+                alt={portfolioData.hero.name}
+                className="about-profile-image"
+              />
             </motion.div>
             
             <motion.div 
